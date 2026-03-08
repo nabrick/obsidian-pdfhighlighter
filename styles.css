@@ -1,0 +1,111 @@
+/* styles.css */
+
+/* Panel lateral */
+.highlight-list {
+  padding: 12px 10px;
+  overflow-y: auto;
+}
+
+.highlight-empty {
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.highlight-item {
+  margin-bottom: 8px;
+  padding: 10px 10px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+  transition: background 0.15s ease;
+  cursor: default;
+}
+
+.highlight-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+/* Fila superior */
+.highlight-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.highlight-color-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.highlight-page-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.highlight-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-normal);
+  cursor: pointer;
+}
+
+.highlight-text:hover {
+  color: var(--text-accent);
+}
+
+.highlight-note-text {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  border-left: 2px solid var(--background-modifier-border);
+  padding-left: 6px;
+}
+
+.highlight-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.highlight-actions button {
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  cursor: pointer;
+  font-size: 13px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: color 0.1s ease, background 0.1s ease;
+}
+
+.highlight-actions button:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+/* Tooltip de nota */
+.pdf-note-tooltip {
+  position: fixed;
+  background: var(--background-primary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  padding: 5px 10px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  font-size: 12px;
+  max-width: 260px;
+  white-space: normal;
+  line-height: 1.4;
+  z-index: 99999;
+}

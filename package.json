@@ -1,0 +1,12 @@
+{
+    "name": "pdfhighlighter-plugin",
+    "version": "1.0.0",
+    "description": "Resaltador de texto en PDFs y guarda las anotaciones como archivos en el vault.",
+    "main": "main.js",
+    "scripts": {
+      "build": "echo 'No build step required for Obsidian plugin.'"
+    },
+    "dependencies": {},
+    "devDependencies": {}
+  }
+  
